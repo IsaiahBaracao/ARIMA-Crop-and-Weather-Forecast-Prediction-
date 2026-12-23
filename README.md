@@ -32,4 +32,5 @@ Hold-out validation was used to observe weather as predictors. Actual data for t
 are compared using RSME, MAE (Hyndman and Koehler 2006), and sMAPE (Makridakis 1993). ARIMA and
 ARIMAX were both tested to determine whether weather improves accuracy on unseen data.
 
-This was used in a research project.
+This was used in a research project with the help of **Claude** and using **R Studio**.
+I also sent a version that supports **VSCode**.
